@@ -15,20 +15,17 @@ Banana use the following technologies:
 ### Front-end
 
 * ReactJS
-
-### Back-end
-
 * API
-* * Ruby on Rails
-* * Unicorn
+  * Ruby on Rails
+  * Unicorn
 * Scraping
-* * Nokogiri
-* * Mechanize
+  * Nokogiri
+  * Mechanize
 * WebServer
-* * Nginx
+  * Nginx
 * Queue
-* * Sidekiq
-* * Redis
+  * Sidekiq
+  * Redis
 
 ### DBMS
 
