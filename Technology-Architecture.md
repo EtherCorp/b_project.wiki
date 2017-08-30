@@ -10,7 +10,7 @@ Here is the approved Diagram 😄
 
 ## Technology specifications
 
-Banana use the following technologies:
+Banana uses the following technologies:
 
 ### Front-end
 
