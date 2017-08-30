@@ -1,6 +1,4 @@
-# Welcome to the Banana Project Wiki!
-
-## What is Banana?
+# What is Banana?
 
 Banana is a project made by _EtherCorp_, which is focused in **Gamers**, helping them to find the best prices for console games. It is posible thanks to searching many gaming sites, like _Trivago_ with hotels, but better.
 
