@@ -4,7 +4,7 @@
 
 ## Technology Architecture Diagram
 
-Here is the approved Diagram 😄
+![Architectural Diagram](https://drive.google.com/open?id=0B1_BsSnAn672aXJTWE16ejB1YkU)
 
 ## Technology specifications
 
