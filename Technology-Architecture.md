@@ -6,7 +6,7 @@
 
 Here is the approved Diagram 😄
 
-![Architecture](https://drive.google.com/file/d/0B2Y7zxLENeBzMXVRaE4zd0gyMmc/view?usp=sharing)
+![Architecture](http://i.imgur.com/uHJ2kvL.png)
 
 ## Technology specifications
 
