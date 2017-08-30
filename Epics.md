@@ -1,7 +1,7 @@
 # Epics
 What are the challenges ahead
 
-1.- Add games of PS4 to the page
+1.- Add games of PS4 to our system
 
      1.1.- Add games of PS4 from todojuegos
      1.2.- Add games of PS4 from sniper
@@ -9,7 +9,7 @@ What are the challenges ahead
      1.4.- Add games of PS4 from Zmart
      1.5-  Add games of PS4 from Microplay
 
-2.- Add games of XONE to the page
+2.- Add games of XONE to our system
 
      2.1.- Add games of XONE from todojuegos
      2.2.- Add games of XONE from sniper
@@ -17,7 +17,7 @@ What are the challenges ahead
      2.4.- Add games of XONE from Zmart
      2.5-  Add games of XONE from Microplay
 
-3.- Add games of Switch to the page
+3.- Add games of Switch to our system
 
      3.1.- Add games of Switch from todojuegos
      3.2.- Add games of Switch from sniper
