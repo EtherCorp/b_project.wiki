@@ -1,6 +1,6 @@
 # Welcome to Banana Project!
 
-(Here is the Banana logo)
+![Banana's Logo](http://i.imgur.com/TxdC2HE.png)
 
 ## What is Banana?
 
