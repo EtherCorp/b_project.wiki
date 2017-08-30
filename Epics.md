@@ -1,4 +1,5 @@
 1.- Add games of PS4 to the page
+
      1.1.- Add games of PS4 from todojuegos
      1.2.- Add games of PS4 from sniper
      1.3.- Add games of PS4 from weplay
@@ -6,6 +7,7 @@
      1.5-  Add games of PS4 from Microplay
 
 2.- Add games of XONE to the page
+
      2.1.- Add games of XONE from todojuegos
      2.2.- Add games of XONE from sniper
      2.3.- Add games of XONE from weplay
@@ -13,16 +15,24 @@
      2.5-  Add games of XONE from Microplay
 
 3.- Add games of Switch to the page
+
      3.1.- Add games of Switch from todojuegos
      3.2.- Add games of Switch from sniper
      3.3.- Add games of Switch from weplay
      3.4.- Add games of Switch from Zmart
      3.5-  Add games of Switch from Microplay
+
 4.- Add a search bar 
+
 5.- Add console filters
+
 6.- Add price filters
+
 7.- Add developer filters
+
 8.- Mail subscription service
-8.1.- Register module of emails
-8.2.- Newsletter module via emails
+
+     8.1.- Register module of emails
+     8.2.- Newsletter module via emails
+
 9.- Price comparison
