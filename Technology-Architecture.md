@@ -31,3 +31,13 @@ Banana uses the following technologies:
 
 * PostgreSQL
 * MongoDB
+
+## Sequence diagrams
+
+Those are sequence diagrams of important features of Banana:
+
+* Scrapping sequence model
+![Scrapping sequence model](http://i.imgur.com/dSF8LbA.png)
+
+* Price request sequence model
+![Price request](http://i.imgur.com/dLvF3Cy.png)
