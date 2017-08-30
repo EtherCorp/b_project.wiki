@@ -4,16 +4,33 @@
 
 ## Technology Architecture Diagram
 
-![Architectural Diagram](https://drive.google.com/open?id=0B1_BsSnAn672aXJTWE16ejB1YkU)
+Here is the approved Diagram 😄
+
+![Architecture](https://drive.google.com/file/d/0B2Y7zxLENeBzMXVRaE4zd0gyMmc/view?usp=sharing)
 
 ## Technology specifications
 
 Banana use the following technologies:
 
-Front-end
+### Front-end
 
-* ...
+* ReactJS
 
-Back-end
+### Back-end
 
-* ...
+* API
+* * Ruby on Rails
+* * Unicorn
+* Scraping
+* * Nokogiri
+* * Mechanize
+* WebServer
+* * Nginx
+* Queue
+* * Sidekiq
+* * Redis
+
+### DBMS
+
+* PostgreSQL
+* MongoDB
