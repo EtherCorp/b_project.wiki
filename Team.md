@@ -11,7 +11,7 @@
 * Oscar Grau
 * Pablo Ulloa
 * Mauricio Rojas
-* Cristian Fernandez
+* Cristian Sepúlveda
 * Rene Zárate
 * Sebastian Cerda
 * Sebastian Reinoso
