@@ -1,3 +1,7 @@
+# Minimum Value Product
+
+Our MVP is the addition of (some) games at least from 3 e-shops using scraping, while the user can compare prices of a product from different shops.
+
 # Epics
 What are the challenges ahead
 
