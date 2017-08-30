@@ -1,17 +1,17 @@
 ### Teach Leader
 
-* Hector Fuentes
+* Héctor Fuentealba
 
 ### Developers
 
 * Esteban Ramirez
 * Isaias Sanchez
 * Cristian Fernandez
-* Fabian Urbina
+* Fabián Urbina
 * Oscar Grau
 * Pablo Ulloa
 * Mauricio Rojas
 * Cristian Sepúlveda
-* Rene Zárate
-* Sebastian Cerda
-* Sebastian Reinoso
+* René Zárate
+* Sebastián Cerda
+* Sebastián Reinoso
