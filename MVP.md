@@ -1,6 +1,7 @@
 # Minimum Value Product
 
-Our MVP is the addition of (some) games at least from 3 e-shops using scraping, while the user can compare prices of a product from different shops.
+Add by scrapping and show in the system the games of at least two stores (to choose) of three systems of video games (Nintendo 3DS, Xbox One and PS4) (Logically with a specific order or categorization).
+In addition to the ability to compare prices between different identical stocks in different stores (i.e. Game A in Store X and Store Y)
 
 # Epics
 What are the challenges ahead
@@ -21,7 +22,7 @@ What are the challenges ahead
      2.4.- Add games of XONE from Zmart
      2.5-  Add games of XONE from Microplay
 
-3.- Add games of Switch to our system
+3.- Add games of N3DS to our system
 
      3.1.- Add games of Switch from todojuegos
      3.2.- Add games of Switch from sniper
@@ -31,11 +32,11 @@ What are the challenges ahead
 
 4.- Add a search bar 
 
-5.- Add console filters
+5.- Add filters
 
-6.- Add price filters
-
-7.- Add developer filters
+     5.1.- Add price filters
+     5.2.- Add developer filters
+     5.3.- Add console type filters
 
 8.- Mail subscription service
 
