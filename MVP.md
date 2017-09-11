@@ -1,34 +1,34 @@
 # Minimum Value Product
 
-Add by scrapping and show in the system the games of at least two stores (to choose) of three systems of video games (Nintendo 3DS, Xbox One and PS4) (Logically with a specific order or categorization).
-In addition to the ability to compare prices between different identical stocks in different stores (i.e. Game A in Store X and Store Y)
+Add pages by scrapping and show in the system the games of at least two stores (to choose) of three video game systems (Nintendo 3DS, Xbox One and PS4) (with a specific order or categorization).
+In addition to the ability to compare prices between different stocks in different stores of the same game (i.e. Game A in Store X and Store Y)
 
 # Epics
 What are the challenges ahead
 
-1.- Add games of PS4 to our system
+1.- Add PS4 games to our system
 
-     1.1.- Add games of PS4 from todojuegos
-     1.2.- Add games of PS4 from sniper
-     1.3.- Add games of PS4 from weplay
-     1.4.- Add games of PS4 from Zmart
-     1.5-  Add games of PS4 from Microplay
+     1.1.- Add PS4 games from todojuegos
+     1.2.- Add PS4 games from sniper
+     1.3.- Add PS4 games from weplay
+     1.4.- Add PS4 games from Zmart
+     1.5-  Add PS4 games from Microplay
 
-2.- Add games of XONE to our system
+2.- Add XONE games to our system
 
-     2.1.- Add games of XONE from todojuegos
-     2.2.- Add games of XONE from sniper
-     2.3.- Add games of XONE from weplay
-     2.4.- Add games of XONE from Zmart
-     2.5-  Add games of XONE from Microplay
+     2.1.- Add XONE games from todojuegos
+     2.2.- Add XONE games from sniper
+     2.3.- Add XONE games from weplay
+     2.4.- Add XONE games from Zmart
+     2.5-  Add XONE games from Microplay
 
-3.- Add games of N3DS to our system
+3.- Add N3DS games to our system
 
-     3.1.- Add games of Switch from todojuegos
-     3.2.- Add games of Switch from sniper
-     3.3.- Add games of Switch from weplay
-     3.4.- Add games of Switch from Zmart
-     3.5-  Add games of Switch from Microplay
+     3.1.- Add N3DS games from todojuegos
+     3.2.- Add N3DS games from sniper
+     3.3.- Add N3DS games from weplay
+     3.4.- Add N3DS games from Zmart
+     3.5-  Add N3DS games from Microplay
 
 4.- Add a search bar 
 
