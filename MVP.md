@@ -1,6 +1,6 @@
 # Minimum Value Product
 
-Add pages by scrapping and show in the system the games of at least two stores (to choose) of three video game systems (Nintendo 3DS, Xbox One and PS4) (with a specific order or categorization).
+Add pages by scrapping and show in the system games of at least two stores (to choose) of three video game systems (Nintendo 3DS, Xbox One and PS4) (with a specific order or categorization).
 In addition to the ability to compare prices between different stocks in different stores of the same game (i.e. Game A in Store X and Store Y)
 
 # Epics
