@@ -40,9 +40,9 @@ What are the challenges ahead
      5.4.- Add category type filters
      5.5.- Add ESRB filters
 
-8.- Mail subscription service
+6.- Mail subscription service
 
-     8.1.- Register module of emails
-     8.2.- Newsletter module via emails
+     6.1.- Register module of emails
+     6.2.- Newsletter module via emails
 
-9.- Price comparison
+7.- Price comparison
