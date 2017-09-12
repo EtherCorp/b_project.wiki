@@ -43,6 +43,16 @@ What are the challenges ahead
 6.- Mail subscription service
 
      6.1.- Register module of emails
-     6.2.- Newsletter module via emails
-
+     6.2.- Registration module via OAuth
+     6.3.- Newsletter module via emails
+     6.4.- User Registration
+     6.5.- List of favorites of the users
+     
 7.- Price comparison
+
+8.- Price history
+
+     8.1.- Graphical display per game
+     8.2.- Data visualization per game
+
+9.- Offer search module
