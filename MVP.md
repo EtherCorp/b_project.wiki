@@ -37,6 +37,8 @@ What are the challenges ahead
      5.1.- Add price filters
      5.2.- Add developer filters
      5.3.- Add console type filters
+     5.4.- Add category type filters
+     5.5.- Add ESRB filters
 
 8.- Mail subscription service
 
