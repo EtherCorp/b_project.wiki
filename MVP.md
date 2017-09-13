@@ -25,7 +25,11 @@ What are the challenges ahead
      3.4.- Add N3DS games from Zmart
      3.5-  Add N3DS games from Microplay
 
-4.- Add a search bar that allows to search for games by his title
+4.- Add a search bar that allows to search for games by
+    
+     4.1.- Search by video game name
+     4.2.- Search according to video game category
+     4.3.- Search by developer
 
 5.- Add filters to a search
 
@@ -35,6 +39,7 @@ What are the challenges ahead
      5.4.- Add category type filters
      5.5.- Add ESRB filters
      5.6.- Add genre filters
+     5.7.- Add mode filters (single-player, multi-player, etc)
 
 6.- Mail subscription service
 
@@ -49,7 +54,8 @@ What are the challenges ahead
 
 8.- Show price history of the games
 
-     8.1.- Graphical display per game
+     8.1.- Add a module that stores the historical prices of the games and the date of these prices (by store)
+     8.1.- Using the historical prices display a graphical per game showing the variation of the price
      8.2.- Data visualization per game
 
 9.- Offer search module 
