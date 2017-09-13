@@ -46,8 +46,7 @@ What are the challenges ahead
      6.3.- Add console type filters
      6.4.- Add category type filters
      6.5.- Add ESRB filters
-     6.6.- Add genre filters
-     6.7.- Add mode filters (single-player, multi-player, etc)
+     6.6.- Add mode filters (single-player, multi-player, etc)
 
 7.- Mail subscription service
 
