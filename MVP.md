@@ -60,9 +60,8 @@ What are the challenges ahead
      
 8.- Price comparison by game 
 
-     8.1.- Show the different prices in the stores by selecting a game
-     8.2.- Add the option to choose which store will be shown in the comparison
-
+     8.1.- Shows the different prices in the stores by selecting a game
+     8.2.- Add the option to chose which store will be shown in the comparison
 9.- Show price history of the games
 
      9.1.- Add a module that stores the historical prices of the games and the date of these prices (by store)
@@ -73,7 +72,7 @@ What are the challenges ahead
 
 11.- Monitoring module of the scrapping status
 
-     11.1.- Know the date of the last price update of the game 
+     11.1.- Save the date of the last price update of the game 
      11.2.- Notify to the team  if there was an error updating the prices 
 
 # Minimum Value Product
