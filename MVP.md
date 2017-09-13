@@ -56,12 +56,12 @@ What are the challenges ahead
      7.3.- Newsletter module via emails
      7.4.- User Registration
      7.5.- Wishlist of the users
-     7.6.- Notify the user when the price of a game on his wishlist lowers its price
      
 8.- Price comparison by game 
 
      8.1.- Shows the different prices in the stores by selecting a game
      8.2.- Add the option to chose which store will be shown in the comparison
+
 9.- Show price history of the games
 
      9.1.- Add a module that stores the historical prices of the games and the date of these prices (by store)
@@ -69,6 +69,10 @@ What are the challenges ahead
      9.3.- Data visualization per game
 
 10.- Offer search module 
+
+     10.1.- Notify the users via e-mail about discounts on the games he wishes (view point 7.5)
+     10.2.- Notify the users via e-mail about historical low costs on the games he wishes (view point 7.5)
+     10-3.- Notify the user when the price of a game on his wishlist lowers its price (view point 7.5)
 
 11.- Monitoring module of the scrapping status
 
