@@ -92,7 +92,7 @@ What are the challenges ahead
 
 5.- Mail subscription service and notify the user when the price of a game on his wishlist lowers its price
 
-6.- Search bar that allows to search for games by his title
+6.- Search bar that allows to search for games
 
 7.- Add filters system to the search
 
