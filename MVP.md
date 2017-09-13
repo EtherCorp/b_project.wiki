@@ -4,10 +4,10 @@ What are the challenges ahead
 1.- Evaluate difficulty in scrapping module
 
      1.1 From todojuegos page
-     1.1 From sniper page
-     1.1 From weplay page
-     1.1 From Zmart page
-     1.1 From Microplay page
+     1.2 From sniper page
+     1.3 From weplay page
+     1.4 From Zmart page
+     1.5 From Microplay page
 
 2.- Add PS4 games to our system
 
