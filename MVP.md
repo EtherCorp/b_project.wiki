@@ -1,8 +1,3 @@
-# Minimum Value Product
-
-Add pages by scrapping and show in the system games of at least two stores (to choose) of three video game systems (Nintendo 3DS, Xbox One and PS4) (with a specific order or categorization).
-In addition to the ability to compare prices between different stocks in different stores of the same game (i.e. Game A in Store X and Store Y)
-
 # Epics
 What are the challenges ahead
 
@@ -30,9 +25,9 @@ What are the challenges ahead
      3.4.- Add N3DS games from Zmart
      3.5-  Add N3DS games from Microplay
 
-4.- Add a search bar 
+4.- Add a search bar that allows to search for games by his title
 
-5.- Add filters
+5.- Add filters to a search
 
      5.1.- Add price filters
      5.2.- Add developer filters
@@ -46,13 +41,41 @@ What are the challenges ahead
      6.2.- Registration module via OAuth
      6.3.- Newsletter module via emails
      6.4.- User Registration
-     6.5.- List of favorites of the users
+     6.5.- Wishlist of the users
+     6.6.- Notify the user when the price of a game on his wishlist lowers its price
      
-7.- Price comparison
+7.- Price comparison by game (shows the different prices in the stores by selecting a game)
 
-8.- Price history
+8.- Show price history of the games
 
      8.1.- Graphical display per game
      8.2.- Data visualization per game
 
-9.- Offer search module
+9.- Offer search module 
+
+10.- Monitoring module of the scrapping status
+
+     10.1.- Know the date of the last price update of the game 
+     10.2.- Notify to the team  if there was an error updating the prices 
+
+# Minimum Value Product
+
+1.- Add games from the three consoles to our system from Todojuegos and Zmart
+
+2.- Price comparison 
+
+3.- Monitoring module of the scrapping
+
+4.- Have user registration
+
+5.- Mail subscription service and notify the user when the price of a game on his wishlist lowers its price
+
+6.- Search bar that allows to search for games by his title
+
+7.- Add filters system to the search
+
+8.- Show price history
+
+
+
+
