@@ -65,7 +65,7 @@ What are the challenges ahead
 9.- Show price history of the games
 
      9.1.- Add a module that stores the historical prices of the games and the date of these prices (by store)
-     9.2.- Using the historical prices display a graphical per game showing the variation of the price
+     9.2.- Using the historical prices display a chart per game showing the variation of the price
      9.3.- Data visualization per game
 
 10.- Offer search module 
