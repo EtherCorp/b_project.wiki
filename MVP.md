@@ -34,6 +34,7 @@ What are the challenges ahead
      5.3.- Add console type filters
      5.4.- Add category type filters
      5.5.- Add ESRB filters
+     5.6.- Add genre filters
 
 6.- Mail subscription service
 
