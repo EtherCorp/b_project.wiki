@@ -41,7 +41,7 @@ What are the challenges ahead
 
 6.- Add filters to a search
 
-     6.1.- Add price filters
+     6.1.- Add price filters (select two values and show all the games with prices in between)
      6.2.- Add developer filters
      6.3.- Add console type filters
      6.4.- Add category type filters
