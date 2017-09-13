@@ -50,7 +50,10 @@ What are the challenges ahead
      6.5.- Wishlist of the users
      6.6.- Notify the user when the price of a game on his wishlist lowers its price
      
-7.- Price comparison by game (shows the different prices in the stores by selecting a game)
+7.- Price comparison by game 
+
+     7.1.- Shows the different prices in the stores by selecting a game
+     7.2.- Add the option to chose which store will be shown in the comparison
 
 8.- Show price history of the games
 
