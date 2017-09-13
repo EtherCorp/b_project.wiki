@@ -65,7 +65,7 @@ What are the challenges ahead
 
 10.- Monitoring module of the scrapping status
 
-     10.1.- Know the date of the last price update of the game 
+     10.1.- Save the date of the last price update of the game 
      10.2.- Notify to the team  if there was an error updating the prices 
 
 # Minimum Value Product
