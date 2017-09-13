@@ -59,8 +59,8 @@ What are the challenges ahead
      
 8.- Price comparison by game 
 
-     8.1.- Shows the different prices in the stores by selecting a game
-     8.2.- Add the option to chose which store will be shown in the comparison
+     8.1.- Show the different prices in the stores by selecting a game
+     8.2.- Add the option to choose which store will be shown in the comparison
 
 9.- Show price history of the games
 
