@@ -1,3 +1,5 @@
+Add pages by scrapping and show in the system games of at least two stores (TodoJuegos and Zmart) of three video game systems (Nintendo 3DS, Xbox One and PS4) (with a specific order or categorization), in addition to the ability to compare prices between different stocks in different stores of the same game (i.e. Game A in Store X and Store Y) and subscribe to some titles, to watch them over and recieve notifications when the price is dropping down. This system must have user accounts, which allows to the users to create wishlist, that suscribe to some games chosen by the user. In way to make easier the administation and control of the system, this must have a administration module, that allows to unsuscribe mails, delete and add users and modify permissions.
+
 # Epics
 What are the challenges ahead
 
@@ -64,8 +66,7 @@ What are the challenges ahead
 9.- Show price history of the games
 
      9.1.- Add a module that stores the historical prices of the games and the date of these prices (by store)
-     9.2.- Using the historical prices display a chart per game showing the variation of the price selecting start date 
-           and end date
+     9.2.- Using the historical prices display a chart per game showing the variation of the price selecting start date and end date
      9.3.- Data visualization per game
 
 10.- Offer search module 
@@ -80,26 +81,3 @@ What are the challenges ahead
      11.2.- Check availability of scrapped sites and notify the team for downtime.
      11.3.- Notify to the team  if there was an error updating the prices.
      11.4.- Make a simple administration panel with obtained data.
-
-
-# Minimum Value Product
-
-1.- Add games from the three consoles to our system from Todojuegos and Zmart
-
-2.- Price comparison 
-
-3.- Monitoring module of the scrapping
-
-4.- Have user registration
-
-5.- Mail subscription service and notify the user when the price of a game on his wishlist lowers its price
-
-6.- Search bar that allows to search for games
-
-7.- Add filters system to the search
-
-8.- Show price history
-
-
-
-
