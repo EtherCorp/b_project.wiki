@@ -79,6 +79,8 @@ What are the challenges ahead
      11.1.- Save the date of the last price update of the game 
      11.2.- Check availability of scrapped sites and notify the team for downtime.
      11.3.- Notify to the team  if there was an error updating the prices.
+     11.4.- Make a simple administration panel with obtained data.
+
 
 # Minimum Value Product
 
