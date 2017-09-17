@@ -1,6 +1,6 @@
 # Development environment
 
-In order to develop correctly and make teamworking easier, we use a specific enviroment, under a Debian based OS, like Ubuntu or Elementary OS. If you want to contribute,
+In order to develop correctly and make teamworking easier, we use a specific enviroment, under a Debian based OS, like Ubuntu or Elementary OS. If you want to contribute, please follow these instructions.
 
 ## To be installed 
 
@@ -12,7 +12,7 @@ In order to develop correctly and make teamworking easier, we use a specific env
 
 ## API
 
-You can follow [this](https://gorails.com/setup/ubuntu/16.04) instructions, but beware with Ruby version (2.4.2). Or you can follow this readme.
+You can follow [these](https://gorails.com/setup/ubuntu/16.04) instructions, but beware with Ruby version (2.4.2). Or you can follow this wiki.
 
 ### RVM install
 
