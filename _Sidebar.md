@@ -5,3 +5,4 @@ Project Information
 
 Developers
 * [Team](https://github.com/EtherCorp/b_project/wiki/Team)
+* [Development environment](https://github.com/EtherCorp/b_project/wiki/Development-environment)
