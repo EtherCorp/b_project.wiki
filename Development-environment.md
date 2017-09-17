@@ -1,0 +1,82 @@
+# Development environment
+
+In order to develop correctly and make teamworking easier, we use a specific enviroment, under a Debian based OS, like Ubuntu or Elementary OS. If you want to contribute,
+
+## To be installed 
+
+ + API
+   - A Ruby Version Manager (i.e. RVM)
+   - Ruby 2.4.2 
+   - Differents Ruby gems 
+   - A relational database (PosgreSQL)
+
+## API
+
+You can follow [this](https://gorails.com/setup/ubuntu/16.04) instructions, but beware with Ruby version (2.4.2). Or you can follow this readme.
+
+### RVM install
+
+Please visit [link](https://rvm.io/) for download and install correctly. 
+
+Usually, the next command execution is required to use RVM propertly:
+
+```shell
+source ~/.rvm/scripts/rvm
+```
+
+### Ruby installation
+
+We use Ruby 2.4.2 (actually the lastest stable release), to guarantee a large support time. With rmv, we can use those commands:
+
+```shell
+rvm install 2.4.2
+rvm use 2.4.2
+```
+
+### Rails and gems installation
+
+We use the lastest rails version (5.1.4) and bundler
+
+```shell
+gem install bundler
+gem install rails -v 5.1.4
+```
+
+### Postgres installation
+
+```shell
+sudo sh -c "echo 'deb http://apt.postgresql.org/pub/repos/apt/ xenial-pgdg main' > /etc/apt/sources.list.d/pgdg.list"
+wget --quiet -O - http://apt.postgresql.org/pub/repos/apt/ACCC4CF8.asc | sudo apt-key add -
+sudo apt-get update
+sudo apt-get install postgresql-common
+sudo apt-get install postgresql-9.5 libpq-dev
+```
+
+After that, create a postgres user (replace *USERNAME* with your username)
+
+```shell
+sudo -u postgres createuser USERNAME -s
+```
+
+### Running the project
+
+#### Gems required
+
+After cloning the project repository, you firstly require download the installed gems. This can take a few minutes.
+
+```shell
+bundle install
+```
+
+#### Database set up
+
+After that, set up database and migrations
+
+```shell
+rake db:create
+rake db:migrate
+rake db:seed
+```
+
+[Here](https://gist.github.com/stevenyap/7038932) you can find more information about rake db commands.
+
