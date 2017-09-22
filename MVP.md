@@ -1,4 +1,6 @@
-Add pages by scrapping and show in the system games of at least two stores (TodoJuegos and Zmart) of three video game systems (Nintendo 3DS, Xbox One and PS4) with a specific order or categorization, in addition to the ability to compare prices between different stocks in different stores of the same game (i.e. Game A in Store X and Store Y) and subscribe to some titles, to watch them over and recieve notifications when the price is dropping down. This system must to have user accounts, which allows to the users to create wishlists, that suscribe to some games chosen by the user. In way to make easier the administation and control of the system, this must to have an administration module, that allows to unsuscribe mails, manage users and modify permissions.
+Our MVP consists of following epics
+
+1.1, 1.2, 2.1, 2.2, 3.1, 3.2, 4.1, 4.2, 5.1, 7.4, 7.5, 8.1, 8.2
 
 # Epics
 What are the challenges ahead
