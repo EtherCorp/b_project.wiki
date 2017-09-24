@@ -1,6 +1,6 @@
 Our MVP consists of following epics
 
-1.1, 1.2, 2.1, 2.2, 3.1, 3.2, 4.1, 4.2, 5.1, 7.4, 7.5, 8.1, 8.2
+1, 2.1, 2.2, 3.1, 3.2, 5.1, 6.3, 7, 8.1, 8.2, 9.1, 9.2, 10, 11, 12.2
 
 # Epics
 What are the challenges ahead
@@ -54,11 +54,10 @@ What are the challenges ahead
 
 7.- Mail subscription service
 
-     7.1.- Register module of emails
-     7.2.- Registration module via OAuth
-     7.3.- Newsletter module via emails
-     7.4.- User Registration
-     7.5.- Wishlist of the users
+     7.1.- Registration module via OAuth
+     7.2.- Newsletter module via emails
+     7.3.- User Registration
+     7.4.- Wishlist of the users
      
 8.- Price comparison by game 
 
@@ -83,3 +82,10 @@ What are the challenges ahead
      11.2.- Check availability of scrapped sites and notify the team for downtime.
      11.3.- Notify to the team  if there was an error updating the prices.
      11.4.- Make a simple administration panel with obtained data.
+
+12.- Add a mechanism that allows to merge the different notations between different shops for the same game
+     
+     12.1.- Create an algorithm to check typos and abbreviations
+     12.2.- Create a set of typos and abbreviations for the games (inverted index)
+
+
