@@ -2,7 +2,7 @@
 ## SQL Database
   This database was designed for all the static data from the game page,in which they can observe the specific data that will be stored in it.
 
-![Database schema](https://media.discordapp.net/attachments/335245504541884437/360530630347456568/SQL_BANANA.png?width=824&height=468)
+![Database schema](https://drive.google.com/file/d/0B6mJZIbBnqqyN0M0NWlITHIzYzA/view?usp=sharing)
 
 ## Dictionary of the sql
 1.Entity: Users
@@ -42,7 +42,7 @@ Entity that is in charge of storing the necessary data of a store, like the url 
 ***
 8.Entity: Log_history_game
 ***
-Intermediary entity that serves, to keep track of price variations, according to its date, in addition to indicating if it has discounts on that date of a particular game.
+Intermediary entity that serves, to keep track of price variations, according to it's date, in addition to indicating if it has discounts on that date of a particular game.
 ***
 9.Entity: Classification
 ***
