@@ -56,6 +56,9 @@ After that, create a postgres user (replace *USERNAME* with your username)
 
 ```shell
 sudo -u postgres createuser USERNAME -s
+psql -u USERNAME --password postgres
+Password for USERNAME: 
+ALTER USER postgres WITH PASSWORD 'postgres';
 ```
 
 ### Running the project
