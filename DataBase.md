@@ -2,6 +2,8 @@
 ## SQL Database
   This database was designed for all the static data from the game page,in which they can observe the specific data that will be stored in it.
 
+![Database schema](https://drive.google.com/file/d/0B6mJZIbBnqqybkk2cm41aUM0cnM/view?usp=sharing)
+
 ![Database schema](https://scontent-scl1-1.xx.fbcdn.net/v/t1.0-9/19598715_10214113525816170_9062777677712261833_n.jpg?oh=697679443e84007638f7d231adefd71f&oe=5A4A9EBD)
 
 ## Dictionary of the sql
