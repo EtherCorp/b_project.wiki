@@ -2,7 +2,7 @@
 ## SQL Database
   This database was designed for all the static data from the game page,in which they can observe the specific data that will be stored in it.
 
-![Database schema](https://www.dropbox.com/s/2iqvifym4fg4no1/SQL%20BANANA.png?dl=0)
+![Database schema](https://photos-6.dropbox.com/t/2/AABqHhgNcYA62imO4sy_5RBe6zYz-4Sj9YAnYV-LhbiOmg/12/29969879/png/32x32/1/_/1/2/SQL%20BANANA.png/EI7pyBYY6AIgBygH/IPjgLqvJOv2Wa6dUwjXgC9lpYMmuFPJHQzeFlkS8Lbc?size=1280x960&size_mode=3)
 
 ## Dictionary of the sql
 1.Entity: users
