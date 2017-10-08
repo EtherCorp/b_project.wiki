@@ -2,7 +2,7 @@
 ## SQL Database
   This database was designed for all the static data from the game page,in which they can observe the specific data that will be stored in it.
 
-![Database schema](blob:blob:https//my.vertabelo.com/22b389f9-55bc-413e-902e-f8789aa1474f)
+![Database schema](blob:https//my.vertabelo.com/22b389f9-55bc-413e-902e-f8789aa1474f)
 
 ## Dictionary of the sql
 1.Entity: users
