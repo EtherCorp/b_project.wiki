@@ -5,7 +5,7 @@
 ## User functionality
 * **Associated Pull Requests:** #3 and #6
 * **Implemented functionality:**
-Allows to interact with users via API.
+Allows interaction with users via API.
 * **Technical details:**
 Use of the gems **devise**, **omniauth**, **devise_token_auth**,
 **dotenv-rails**.
@@ -39,14 +39,14 @@ Create a roles and authorization system.
 ## Zmart and Weplay scraping
 * **Associated Pull Request:** #2
 * **Implemented functionality:**
-Scrapes Zmart and Weplay's websites, for the time being probing both page's
+Scrapes Zmart and Weplay's websites, for the time being, probing both page's
 first page of PS4 and XONE games.
 * **Technical details:**
 Use of the gem **mechanize**
-The information obtained in the scraping process is stores in an array. In the 
+The information obtained in the scraping process is stored in an array. In the 
 future, this array must be transformed into a JSON file and stored in MongoDB.
 * **Usage:**
-Star rail's webserver.
+Start rail's webserver.
 
 In the browser, copy the follwing URLs:
 
