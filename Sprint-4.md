@@ -9,7 +9,7 @@ Allows interaction with users via API.
 * **Technical details:**
 Use of the gems **devise**, **omniauth**, **devise_token_auth**,
 **dotenv-rails**.
-Table user created.
+Table *users* created.
 * **Usage:**
 Must the done through interacting with the API (Postman can be used to test
 functionalities)
