@@ -73,7 +73,8 @@ bundle install
 ```
 
 #### Database set up
-Firstly, you need use .default files as templates, and make the `config/cable.yml`, `config/database.yml` y `config/secrets.yml`
+
+Firstly, you need use .default files as templates, and make the `config/cable.yml`, `config/database.yml` and `config/secrets.yml`
 
 Next, you must create a new secret_key, with shell command:
 
