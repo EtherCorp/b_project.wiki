@@ -3,6 +3,7 @@ Project Information
 * [Technology Architecture](https://github.com/EtherCorp/b_project/wiki/Technology-Architecture)
 * [MVP](https://github.com/EtherCorp/b_project/wiki/MVP)
 * [DataBase](https://github.com/EtherCorp/b_project/wiki/DataBase)
+* [Functionalities](https://github.com/EtherCorp/b_project/wiki/Functionalities)
 
 Developers
 * [Team](https://github.com/EtherCorp/b_project/wiki/Team)
