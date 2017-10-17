@@ -73,13 +73,19 @@ bundle install
 ```
 
 #### Database set up
+Firstly, you need use .default files as templates, and make the `config/cable.yml`, `config/database.yml` y `config/secrets.yml`
+
+Next, you must create a new secret_key, with shell command:
+
+`rake secret`
+
+Then paste the key in the archive `config/secrets.yml` (replace the key from `development: secret_key_base:`)
 
 After that, set up database and migrations
 
 ```shell
 rake db:create
 rake db:migrate
-rake db:seed
 ```
 
 [Here](https://gist.github.com/stevenyap/7038932) you can find more information about rake db commands.
