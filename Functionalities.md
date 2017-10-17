@@ -8,7 +8,7 @@ This table shows all the functionalities that can be performed by the user, spec
 |4| Disable an account| No | To do |
 |5| Modify profile settings| No | **Done** |
 |6| Compare prices of the same product in different stores | No | To do |
-|7| Search games using text| **Yes** | **Done** |
+|7| Search games using text| **Yes** | *Doing* |
 |8| Search games using filters| **Yes** | **Done** |
 |9| Redirect to the store of the published games| **Yes** | To do |
 |10| Add a game to the Wishlist| No | To do |
