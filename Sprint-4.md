@@ -60,3 +60,14 @@ This method only allows to obtain the information, to show the work in progress.
 * **For the next Sprint:**
 In the the upcoming sprint it is expecetd to be able to scrape all the pages
 of the games in Zmart's and Weplay's websites.
+
+## Monitoring Research
+In this case, we found two monitoring gems that would let us know if there are connection problems:
+* **God Gem** (simply and goood! :D )
+* **Sensu Gem** (more sophisticated :/ )
+
+On the other hand, in terms of simplicity, a function that allows to ping the scrapping sites, would be enough as a basic initial monitoring! and will let us know if the sites are up or down.
+
+To get the ping done automatically, a good way would be to use the "whenever" gem, that allows scheduling the execution of blocks of code at a specific time or by time intervals (awesome right?).
+* **For the next Sprint:**
+In the the upcoming sprint it is expecetd to be able to implement a initial monitoring module, meaking use of the gem´s established in this research. 
