@@ -76,7 +76,7 @@ bundle install
 
 Firstly, you need use .default files as templates, and make the `config/cable.yml`, `config/database.yml` and `config/secrets.yml`
 
-Next, you must create a new secret_key, with shell command:
+Next, you must create a new secret_key (just for security), with shell command:
 
 `rake secret`
 
