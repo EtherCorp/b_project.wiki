@@ -1,7 +1,7 @@
 This table shows all the functionalities that can be performed by the user, specifying if its only for loged users, only admins or general use. The develop state divides on three: 'Done', 'Doing' and 'To do'.
 
 | | Functionality (*The user can...*) | Part of the Mvp | Develop State |
-| --- | --- | :---: | --- |
+| --- | --- | :---: | :---: |
 |1| Register on the page (using Mail)| **Yes** | **Done** |
 |2| Register on the page (using OAuth)| **Yes** | To do |
 |3| Log in on the account| **Yes** | To do |
