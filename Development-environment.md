@@ -60,6 +60,7 @@ psql -u USERNAME --password postgres
 Password for USERNAME: 
 ALTER USER postgres WITH PASSWORD 'postgres';
 ```
+[Here](https://www.digitalocean.com/community/tutorials/como-instalar-y-utilizar-postgresql-en-ubuntu-16-04-es) and [here](https://l.facebook.com/l.php?u=https%3A%2F%2Fgorails.com%2Fsetup%2Fubuntu%2F17.04%23postgresql&h=ATM2BRxlnjNBQDUiLEsuRQMJa4aAEy1J6ANxTn2vlqvUlQmHuVbD211fS-aGY2CdK6YYYEQyFd5Lt2fxn-CJzPV5pjRUbhyHAolIXHQzGB-YpLQTMGlGVSwU0ISZdTBHEjc) you can find aditional info about Postgres installation and configuration.
 
 ### Running the project
 
