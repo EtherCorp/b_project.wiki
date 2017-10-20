@@ -65,7 +65,7 @@ ALTER USER postgres WITH PASSWORD 'postgres';
 
 ### MongoDB Installation
 
-You can follow [this](https://docs.mongodb.com/manual/administration/install-on-linux/) to install MongoDB, or follow the next instructions:
+We use version 2.6.10. You can follow [this](https://docs.mongodb.com/manual/administration/install-on-linux/) to install MongoDB, or follow the next instructions:
 
 ```shell
 sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv 7F0CEB10
@@ -91,7 +91,7 @@ mongod
 mongo 
 ```
 
-To install the mongoid gem you need to run bundle install (if you haven't yet). That gem will allow you to connect the Rails project with the MongoDB. For mor information about Mongoid follow [this](https://docs.mongodb.com/mongoid/master/) link.
+To install the mongoid gem you need to run bundle install (specified on "Running the project" section). That gem will allow you to connect the Rails project with the MongoDB. For mor information about Mongoid follow [this](https://docs.mongodb.com/mongoid/master/) link.
 
 ### Running the project
 
