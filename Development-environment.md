@@ -9,6 +9,7 @@ In order to develop correctly and make teamworking easier, we use a specific env
    - Ruby 2.4.2 
    - Differents Ruby gems 
    - A relational database (PosgreSQL)
+   - A NoSQL database (MongoDB)
 
 ## API
 
@@ -61,6 +62,37 @@ Password for USERNAME:
 ALTER USER postgres WITH PASSWORD 'postgres';
 ```
 [Here](https://www.digitalocean.com/community/tutorials/como-instalar-y-utilizar-postgresql-en-ubuntu-16-04-es) and [here](https://l.facebook.com/l.php?u=https%3A%2F%2Fgorails.com%2Fsetup%2Fubuntu%2F17.04%23postgresql&h=ATM2BRxlnjNBQDUiLEsuRQMJa4aAEy1J6ANxTn2vlqvUlQmHuVbD211fS-aGY2CdK6YYYEQyFd5Lt2fxn-CJzPV5pjRUbhyHAolIXHQzGB-YpLQTMGlGVSwU0ISZdTBHEjc) you can find aditional info about Postgres installation and configuration.
+
+### MongoDB Installation
+
+You can follow [this]() to install MongoDB, or follow the next instructions:
+
+```shell
+sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv 7F0CEB10
+
+echo 'deb http://downloads-distro.mongodb.org/repo/ubuntu-upstart dist 10gen' | sudo tee /etc/apt/sources.list.d/mongodb.list
+
+sudo apt-get update
+sudo apt-get install mongodb-10gen = 2.2.3
+```
+
+To test your installation run the next commands
+
+```shell
+(Testing)
+sudo service mongodb start
+sudo service mongodb stop
+sudo service mongodb restart
+```
+
+To run mongo on the console use
+
+```shell
+mongod
+mongo 
+```
+
+To install the mongoid gem you need to run bundle install (if you haven't yet). That gem will allow you to connect the Rails project with the MongoDB. For mor information about Mongoid follow [this](https://docs.mongodb.com/mongoid/master/) link.
 
 ### Running the project
 
