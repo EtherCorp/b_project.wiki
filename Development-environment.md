@@ -81,7 +81,6 @@ To test your installation run the next commands, when done, check the file in /v
 ```shell
 sudo service mongodb start
 sudo service mongodb stop
-sudo service mongodb restart
 ```
 
 To run mongo on the console use (runing each command on a different terminal)
@@ -91,7 +90,7 @@ mongod
 mongo 
 ```
 
-To install the mongoid gem you need to run bundle install (specified on "Running the project" section). That gem will allow you to connect the Rails project with the MongoDB. For mor information about Mongoid follow [this](https://docs.mongodb.com/mongoid/master/) link.
+To install the Mongoid gem (6.1.0) you need to run bundle install (specified on "Running the project" section). That gem will allow you to connect the Rails project with the MongoDB. For mor information about Mongoid follow [this](https://docs.mongodb.com/mongoid/master/) link.
 
 ### Running the project
 
