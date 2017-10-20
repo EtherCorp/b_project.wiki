@@ -65,15 +65,15 @@ ALTER USER postgres WITH PASSWORD 'postgres';
 
 ### MongoDB Installation
 
-We use version 2.6.10. You can follow [this](https://docs.mongodb.com/manual/administration/install-on-linux/) to install MongoDB, or follow the next instructions:
+We use version 3.4.9. You can follow [this](https://docs.mongodb.com/manual/administration/install-on-linux/) to install MongoDB, or follow the next instructions:
 
 ```shell
-sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv 7F0CEB10
+sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv 0C49F3730359A14518585931BC711F9BA15703C6
 
-echo 'deb http://downloads-distro.mongodb.org/repo/ubuntu-upstart dist 10gen' | sudo tee /etc/apt/sources.list.d/mongodb.list
+echo "deb [ arch=amd64,arm64 ] http://repo.mongodb.org/apt/ubuntu xenial/mongodb-org/3.4 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-3.4.list
 
 sudo apt-get update
-sudo apt-get install mongodb-10gen = 2.2.3
+sudo apt-get install -y mongodb-org
 ```
 
 To test your installation run the next commands, when done, check the file in /var/log/mongodb/mongod.log, it should write "[initandlisten] waiting for connections on port <port>". By default <port> should be 27017
