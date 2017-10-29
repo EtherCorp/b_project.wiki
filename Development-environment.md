@@ -76,14 +76,15 @@ sudo apt-get update
 sudo apt-get install -y mongodb-org
 ```
 
-To test your installation run the next commands, when done, check the file in /var/log/mongodb/mongod.log, it should write "[initandlisten] waiting for connections on port <port>". By default <port> should be 27017
+To test your installation run the next commands:
 
 ```shell
 sudo service mongodb start
 sudo service mongodb stop
 ```
+When done, check the file in "/var/log/mongodb/mongod.log", it should write "[initandlisten] waiting for connections on port <port>" (By default <port> should be 27017).
 
-To run mongo on the console use (runing each command on a different terminal)
+To run mongo in the terminal, use (runing each command on a different terminal):
 
 ```shell
 mongod
