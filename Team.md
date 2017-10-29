@@ -1,17 +1,15 @@
 ### Teach Leader
 
-* Héctor Fuentealba
+* Fabián Urbina
 
 ### Developers
 
-* Esteban Ramirez
-* Isaias Sanchez
+* Alexis Casanueva
+* Kevin Álvarez
 * Cristian Fernandez
-* Fabián Urbina
 * Oscar Grau
+* Luis Migryk
+* Esteban Ramirez
+* Javiera Saez
 * Pablo Ulloa
-* Mauricio Rojas
-* Cristian Sepúlveda
 * René Zárate
-* Sebastián Cerda
-* Sebastián Reinoso
