@@ -2,7 +2,7 @@
 ## SQL Database
   This database was designed for all the static data from the game page,in which they can observe the specific data that will be stored in it.
 
-![Database schema](https://scontent.fscl7-1.fna.fbcdn.net/v/t1.0-9/23244147_10214452531131091_3369552542738150261_n.jpg?oh=455e3f9dfb09f54ea9d9d88c065badc5&oe=5AA89E3E)
+![Database schema](https://scontent-scl1-1.xx.fbcdn.net/v/t1.0-9/23231602_10214456085979960_3624892924041725937_n.jpg?oh=faa7dca81b77c4119be7b2cbadfb9030&oe=5A6BB6B5)
 
 ## Dictionary of the sql
 Entity: **users**
@@ -21,6 +21,9 @@ A product is an item that contains one or more games in itself and can be found 
 ***
 Entity: **game_asociations** 
 Entity that contains the games x product asociations and, also, the relation of each existing asociation to their respective platform and involved companies. 
+***
+Entity: **involved_companies**
+This entity consists in all the game_asociations x companies relations, plus the role that they adopted during the development of the respective title for a specific platform.
 ***
 Entity: **genres**
 Entity that is responsible for storing the categories or genres of a game. Ex: Action, Survival, 2D, Indie, Terror, etc.
