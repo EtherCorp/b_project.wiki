@@ -31,6 +31,15 @@ Entity that is in charge of storing the necessary data of a store, like the url 
 Entity: **game_prices**
 Intermediary entity that serves, to keep track of price variations, according to it's date, in addition to indicating if it has discounts on that date of a particular game.
 ***
+Entity: **normatives** 
+This entity stores the basic info of diferent legal age restrictions towards multimedia content available in diferent countries.
+***
 Entity: **classifications**
 Entity thas is in charge of storing the age classification standard of games
+***
+Entity: **evaluations** 
+This entity stores the user's feedback of a store as a number between 1 and 5.
+***
+Entity: **currencies** 
+This entity stores the various money types supported by this web aplication
 ***
