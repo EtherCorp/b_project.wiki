@@ -2,7 +2,7 @@
 ## SQL Database
   This database was designed for all the static data from the game page,in which they can observe the specific data that will be stored in it.
 
-![Database schema](https://scontent.fscl7-1.fna.fbcdn.net/v/t1.0-9/22814162_10214365357071794_3765196265793853112_n.jpg?oh=6550bb5b76878fbbcb15865bbb17b3c7&oe=5A70EA4A)
+![Database schema](https://scontent.fscl7-1.fna.fbcdn.net/v/t1.0-9/23244147_10214452531131091_3369552542738150261_n.jpg?oh=455e3f9dfb09f54ea9d9d88c065badc5&oe=5AA89E3E)
 
 ## Dictionary of the sql
 Entity: **users**
