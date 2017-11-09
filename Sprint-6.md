@@ -67,3 +67,43 @@ This Pull Request only allows to obtain the information, and saved in a NoSQL da
 
 * **For the next Sprint:**
 In the upcoming sprint it is expected to be able save the information obtained in the relational database.
+
+# Read games from igdb API
+**Associated Pull Request:** #17
+
+### Implemented functionality
+Read games from IGDB API, with developer, publishers, keywords, genres, platforms, alternative_names. Also, added a task for execute it and test funtionality.
+
+### Technical details
+
+* Use of gems ** Faraday and Faraday Middleware**
+* Info obtained from api of igdb.
+* Needs a database table, igdb_keys.
+* Balance keys if is necessary.
+
+### Usage  
+
+* Install new gems
+```
+bundle install
+```
+* Create db (if necessary) and migrate
+```
+rake db:create
+rake db:migrate
+```
+* Select some keys from [here](https://docs.google.com/spreadsheets/u/1/d/1_2ZipYeLPA_i9vmLm4wxj5BkuC9UoYL9OTaIJHQcX2w/edit#gid=0) or register [here](https://api.igdb.com/signup). You need execute from `rails c`, for each key
+```
+key = IgdbKey.create(key: KEY, owner_email: EMAIL, key_class: free)
+```
+* Execute command and see results
+```
+rake add_data:games
+```
+
+### Next steps
+* Store data in a database
+* Monitoring system
+* Use queues for better queries
+* Optimize quantity of API requests 
+
