@@ -25,7 +25,7 @@ Start rail's webserver.
 
 * Start the rails console
 
-     rails console
+      rails console
   
 
 In the browser, copy the follwing URL for monitoring the queue:
