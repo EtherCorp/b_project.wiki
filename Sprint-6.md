@@ -13,17 +13,17 @@ The information obtained in the scraping process is sended to a queue.the elemen
 Start rail's webserver.  
   
       Rails s  
-Start Redis server  
+* Start Redis server  
 
       redis-server  
-Start Mongo Service   
+* Start Mongo Service   
 
       mongod  
-Start Sidekiq  
+* Start Sidekiq  
 
       bundle exec sidekiq  
 
-and finally Start the rails console
+* Start the rails console
 
      rails console
   
