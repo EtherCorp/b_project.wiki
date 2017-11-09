@@ -107,12 +107,12 @@ rake add_data:games
 * Use queues for better queries
 * Optimize quantity of API requests 
 
-## Banana's API
+## Banana's API (in development)
 * **Associated Pull Request:** #18
 * **Implemented functionality:**
-Single Entity Crud funcionalities (get and post), JSON defined as data format.
+Single Entity Crud funcionalities (get, post and update), JSON defined as data format.
 * **Technical details:**
-Implementation of the gem Grape for the construction of the API.
+Implementation of the gem Grape and Grape Entity for the construction of the API.
 * **Usage:**  
 * Install gems
 ```
