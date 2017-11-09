@@ -107,3 +107,9 @@ rake add_data:games
 * Use queues for better queries
 * Optimize quantity of API requests 
 
+# General to do in next sprint
+
+* Create Front-end
+* Create Monitoring module
+* Integrate the different modules
+* Connect Front-end and Back-end
