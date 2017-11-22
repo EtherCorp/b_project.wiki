@@ -35,3 +35,39 @@ This Pull Request only allows to obtain the information, and saved in a NoSQL da
 
 * **For the next Sprint:**
 In the upcoming sprint it is expected to be able save the information obtained in the relational database.
+
+## Monitoring Module
+* **Associated Pull Request:** #24
+* **Implemented functionality:**
+Monitor Server hardware status and Monitor Stores status to register if they're online.
+
+### Server Monitoring:
+* Disk usage (GB and %)
+* CPU usage (%)
+* Active memory used (RAM)
+* Bandwidth (Rx and Tx)
+* Disk I/O (writes and reads)
+This is logged in the application’s Database
+
+### Store Monitoring:
+* Check Net status via ping with online pages.
+* Google
+* Facebook
+* Twitter
+*This pages are always online, so we can use them to check our net status*
+Check Stores status and log on Database.
+
+### Usage
+First, all gems must be installed
+```
+bundle install
+```
+Rake task can be executed to test this feature
+* Server monitoring
+```
+bundle exec rake monitor:usage
+```
+* Net status and store monitoring (actually monitoring Zmart status)
+```
+bundle exec rake monitor:ping
+```
