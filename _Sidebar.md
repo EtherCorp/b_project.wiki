@@ -12,3 +12,4 @@ Developers
 Reports
 * [Sprint 4](https://github.com/EtherCorp/b_project/wiki/Sprint-4)
 * [Sprint 6](https://github.com/EtherCorp/b_project/wiki/Sprint-6)
+* [Sprint 7](https://github.com/EtherCorp/b_project/wiki/Sprint-7)
