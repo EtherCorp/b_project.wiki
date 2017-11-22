@@ -1,7 +1,9 @@
 ## Refactoring Scraper, Workers and created Driver 
 * **Associated Pull Request:** #22
 * **Implemented functionality:**
-Creation Driver for transformation to unique format and refactoring Scraper modules.
+Creation Driver for transformation to unique format and refactoring Scraper modules, Drivers is separated in different file for your modulation.
+Refactoring Scraper and separated in different file by page
+
 
 * **Technical details:**
 Use of the gems **Redis, Sidekiq and Mongo**
