@@ -54,7 +54,9 @@ This is logged in the application’s Database
 * Google
 * Facebook
 * Twitter
+
 *This pages are always online, so we can use them to check our net status*
+
 Check Stores status and log on Database.
 
 ### Usage
