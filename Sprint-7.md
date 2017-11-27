@@ -82,12 +82,22 @@ Initial homepage (with fake data) connected to the application technologies.
 Technologies: 
 * React js.
 * Materialize.
+* Webpacker
 * Foreman gem.
 
 * **Usage:**  
 First, all gems must be installed
 ```
 bundle install
+```
+Install webpacker
+```
+rails webpacker:install
+rails webpacker:install:react
+```
+Install foreman
+```
+gem install foreman
 ```
 Then starts foreman  
 ```
