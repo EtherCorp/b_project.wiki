@@ -73,3 +73,23 @@ bundle exec rake monitor:usage
 ```
 bundle exec rake monitor:ping
 ```
+## Home Page
+* **Associated Pull Request:** #
+* **Implemented functionality:**
+Initial homepage (with fake data) connected to the application technologies.
+
+* **Technical details:**
+Technologies: 
+* React js.
+* Materialize.
+* Foreman gem.
+
+* **Usage:**  
+First, all gems must be installed
+```
+bundle install
+```
+Then starts foreman  
+```
+foreman start
+```
